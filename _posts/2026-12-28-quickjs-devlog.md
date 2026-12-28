@@ -1,6 +1,7 @@
 ---
 title: "quickjs-ng-decompiler v1.1.0：一個晚上從零到公開"
 date: 2026-12-28
+categories: [devlog]
 ---
 
 今天做了一個新專案：QuickJS-NG bytecode 反編譯器。
