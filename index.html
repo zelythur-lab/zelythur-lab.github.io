@@ -356,7 +356,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   
     <section id="devlog" class="flex flex-col gap-gutter-md">
       <h2 class="font-headline text-headline-lg text-on-surface">Devlog</h2>
-      <p class="font-body text-body-md text-on-surface-variant">專案進度：QuickJS-NG Decompiler v1.0.0 已公開，CTF 316 堂、Chain 72 堂上線。</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant">2026-12-28</span>
+          <h3 class="font-title text-title-lg text-primary">QuickJS-NG Decompiler v1.0.0 公開</h3>
+          <p class="font-body text-body-md text-on-surface-variant">bytecode 還原 JavaScript，11 樣本 round-trip 全過。</p>
+        </article>
+      </div>
     </section>
 </main>
 
