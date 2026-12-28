@@ -294,6 +294,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </article>
 
+        
+        <article class="rounded-xl bg-pastel-lavender p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-headline text-headline-md">QuickJS-NG Decompiler</h3>
+          </header>
+          <p class="font-body text-body-md">開發工具：把 QuickJS-NG bytecode 還原成看得懂的 JavaScript，v1.0.0 已公開。</p>
+          <a href="https://github.com/zelythur-lab/quickjs-ng-decompiler" class="inline-flex items-center gap-gutter-xs min-h-[44px]">GitHub repo</a>
+        </article>
+
         <!-- Product 4: CTF Course -->
         <article data-component-id="card-product-peach" data-component-type="card" data-component-variant="pastel" class="bg-pastel-peach rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
           <div class="flex flex-col gap-gutter-sm">
@@ -341,7 +350,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </section>
 
-  </main>
+  
+    <section id="devlog" class="flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg text-on-surface">Devlog</h2>
+      <p class="font-body text-body-md text-on-surface-variant">專案進度：QuickJS-NG Decompiler v1.0.0 已公開，CTF 316 堂、Chain 72 堂上線。</p>
+    </section>
+</main>
 
   <!-- Shared App Footer (matching Home.html) -->
   <footer class="bg-surface border-t border-outline-variant mt-section">
