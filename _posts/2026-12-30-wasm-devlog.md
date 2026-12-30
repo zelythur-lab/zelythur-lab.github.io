@@ -1,6 +1,6 @@
 ---
 title: "wasm-decompiler v1.0.0：把 .wasm 還原成看得懂的偽代碼"
-date: 2026-12-30
+date: 2026-12-30 07:09:20 +0800
 categories: [devlog]
 ---
 
