@@ -1,4 +1,5 @@
-title: zelythur-lab
-url: https://www.zelythur.me
+title: stevenliu-lab
+url: https://stevenliu-lab.github.io
+timezone: Asia/Taipei
 plugins:
   - jekyll-sitemap
