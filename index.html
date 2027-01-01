@@ -364,21 +364,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section id="devlog" class="flex flex-col gap-gutter-md">
       <h2 class="font-headline text-headline-lg text-on-surface">Devlog</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        {% for post in site.categories.devlog limit:4 %}
         <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
-          <span class="font-label text-label-sm text-on-surface-variant">2026-12-30</span>
-          <h3 class="font-title text-title-lg text-primary"><a href="/devlog/2026/12/30/wasm-v17-devlog.html">wasm-decompiler v1.7.0：官方 spec suite 7644 函式零錯誤</a></h3>
-          <p class="font-body text-body-md text-on-surface-variant">七支真實二進位 56118 函式零 unsupported。</p>
+          <span class="font-label text-label-sm text-on-surface-variant">{{ post.date | date: "%Y-%m-%d" }}</span>
+          <h3 class="font-title text-title-lg text-primary"><a href="{{ post.url }}">{{ post.title }}</a></h3>
+          <p class="font-body text-body-md text-on-surface-variant">{{ post.excerpt | strip_html | truncate: 80 }}</p>
         </article>
-        <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
-          <span class="font-label text-label-sm text-on-surface-variant">2026-12-30</span>
-          <h3 class="font-title text-title-lg text-primary"><a href="/devlog/2026/12/30/wasm-devlog.html">wasm-decompiler v1.0.0：把 .wasm 還原成看得懂的偽代碼</a></h3>
-          <p class="font-body text-body-md text-on-surface-variant">WABT 移除 wasm-decompile，缺口就在那裡。</p>
-        </article>
-        <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
-          <span class="font-label text-label-sm text-on-surface-variant">2026-12-28</span>
-          <h3 class="font-title text-title-lg text-primary"><a href="/devlog/2026/12/28/quickjs-devlog.html">quickjs-ng-decompiler v1.1.0：一個晚上從零到公開</a></h3>
-          <p class="font-body text-body-md text-on-surface-variant">今天做了一個新專案：QuickJS-NG bytecode 反編譯器。</p>
-        </article>
+        {% endfor %}
       </div>
     </section>
 </main>
